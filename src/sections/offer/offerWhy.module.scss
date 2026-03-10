@@ -1,0 +1,21 @@
+/* offerWhy.module.scss */
+
+.why {
+  max-width: 900px;
+  margin: 4rem 1rem;
+  padding: 4rem 2rem;
+  background: rgba(0,0,0,0.03);
+}
+
+.why h3 {
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  margin-bottom: 2rem;
+}
+
+.why p {
+  line-height: 1.9;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+}

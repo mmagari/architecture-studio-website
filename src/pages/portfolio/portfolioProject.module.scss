@@ -1,0 +1,40 @@
+.section {
+  padding: 4rem 2rem;
+}
+
+.header {
+  margin-top: 2rem;
+  margin-bottom: 3rem;
+}
+
+.title {
+  font-size: clamp(1.5rem, 4vw, 1.6rem);
+  text-transform: uppercase;
+  display: flex;
+  justify-content: center;
+}
+
+.description {
+  display: block;
+  text-align: justify;
+  text-align: center;
+  max-width: 1400px;
+  margin: 2rem auto 4rem auto;
+  padding: 0 4rem;  
+  font-size: 1.1rem;
+  white-space: pre-line; 
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+@media (max-width: 1376px) {
+  .section {
+  padding: 2rem 2rem;
+  }
+  .overlay {
+    opacity: 1;
+  }
+  .description {
+    padding: 0;
+  }
+}

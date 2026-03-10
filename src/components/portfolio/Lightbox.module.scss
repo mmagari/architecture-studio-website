@@ -1,0 +1,111 @@
+.lightbox {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0,0,0,0.92);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+.content {
+  margin-top: 2rem;
+  position: relative;
+  max-width: 92vw;
+  max-height: 92vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  touch-action: pan-y;
+}
+
+.image {
+  width: auto;
+  height: auto;
+  max-width: 70hw;
+  max-height: 55vh;
+  display: block;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+  margin: 2.5rem auto 0 auto;
+  cursor: grab;
+  opacity: 1;
+  transition: 
+    opacity 0.65s ease,
+    transform 0.65s cubic-bezier(.22,.61,.36,1);
+  transform: translateZ(0);
+  filter: saturate(0.95) contrast(0.98);
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+.image:active {
+  cursor: grabbing;
+}
+
+.fadeNext {
+  opacity: 0;
+  transform: translateX(-180px);
+}
+
+.fadePrev {
+  opacity: 0;
+  transform: translateX(180px);
+}
+
+.lightbox button {
+  position: absolute;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0.8rem;
+  border-radius: 6px;
+  transition: background 0.55s ease;
+}
+
+.close {
+  top: 0px;
+  right: 10px;
+  z-index: 10000;
+}
+
+.prev {
+  left: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.next {
+  right: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.counter {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  color: white;
+  letter-spacing: 0.1em;
+  z-index: 10000;
+}
+
+@media (max-width: 768px) {
+  .image{
+    max-width: 95vw;
+    max-height: 65vh;
+  }
+   .prev,
+    .next {
+    opacity: 0;
+    pointer-events: none;
+  }
+}

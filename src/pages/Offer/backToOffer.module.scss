@@ -1,0 +1,48 @@
+.back {
+  position: fixed;
+  top: 140px; 
+  right: 1rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  text-decoration: none;
+  color: var(--color-text);
+  opacity: 1;
+
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  padding: 1rem;
+  z-index: 50;
+}
+
+.back:hover {
+  opacity: 0.5;
+}
+
+.icon {
+  transition: transform 0.4s ease;
+}
+
+.back:hover .icon {
+  transform: translateX(-8px);
+}
+
+.back span {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1375px) {
+  .back {
+    position: static;
+    margin: 2rem 0;
+    align-items: flex-end;
+  }
+
+  .icon {
+    width: 80px;
+  }
+}
+
